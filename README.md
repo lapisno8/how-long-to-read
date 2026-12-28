@@ -2,8 +2,9 @@
 
 A small self-check for storyboard dwell time: instead of guessing a
 `min_dwell_s` per shot, list what the viewer must newly read in that shot
-(`read_elements`: new location, new person, seat relation, gaze shift,
-prop state, hand change, dialogue line, reaction, enter/exit), sum a
+(`read_elements`: new location, same location, new person, seat relation, gaze shift,
+prop state, hand change, dialogue line (actual duration when timed),
+reaction, enter/exit, text reading), sum a
 per-element starting estimate, and flag any shot that stays shorter than
 its information load — including a declared `min_dwell_s` set below the
 estimate.
